@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelajah Wisata - Destinasi Lokal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <h1 class="logo">Pesona<span>Semarang</span></h1>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showPage('home')">Beranda</a></li>
+                <li><a href="#" onclick="showPage('destinations')">Destinasi</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="page active">
+        <div class="hero">
+            <div class="hero-content">
+                <h2>Temukan Keindahan Alam Tersembunyi</h2>
+                <p>Eksplorasi tempat wisata terbaik dengan fasilitas lengkap dan pemandangan memukau.</p>
+                <button class="btn-primary" onclick="showPage('destinations')">Lihat Destinasi</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations" class="page">
+        <div class="container">
+            <h2 class="section-title">Destinasi Populer</h2>
+            <div class="dest-grid" id="dest-grid">
+                <div class="card" onclick="showDetail('watugunung')">
+                    <img src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&w=800" alt="Watu Gunung">
+                    <div class="card-info">
+                        <h3>Watu Gunung</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Ungaran Barat, Semarang</p>
+                        <span class="rating">⭐ 4.3 (6,311 ulasan)</span>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="detail" class="page">
+        <div class="container detail-container" id="detail-content">
+            </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
